@@ -22,6 +22,12 @@ keys.forEach(function(key) {
     });
 });
 document.addEventListener("keydown", function(event) {
+    const key = document.querySelector(`.key[data-key="${event.keyCode}"]`);
+    if (!key) return;
+    key.classList.add("playing");
     const sound = new Audio(sounds[event.keyCode]);
     sound.play();
+    key.addEventListener("transitionend", function() {
+            key.classList.remove("playing");
+        });
 });
