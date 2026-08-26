@@ -1,0 +1,47 @@
+body{
+    background-image:url("background.jpg");
+    background-size:cover;
+}
+p{
+    color:#ffff00;
+}
+h3{
+    color:white;
+}
+.key h3,
+.key p {
+    margin: 0;
+}
+
+.key p {
+    margin-top: 5px;
+}
+.keys{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+.key{
+    border:0.3rem solid black;
+    border-radius:2px;
+    margin:1rem;
+    width: 70px;
+    height: 70px;
+    text-align:center;
+    color:white;
+    background: rgba(0, 0, 0, 0.5);
+    transition: all 0.09s ease;
+
+}
+.key {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.playing {
+    transform: scale(1.1);
+    border-color: #ffc600;
+    box-shadow: 0 0 1rem #ffc600;
+}
